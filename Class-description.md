@@ -25,7 +25,7 @@
 
 ## Methods description
 
-### getColor() 
+### `getColor()` 
 As the simplest method, we suggest you start writing the `getColor()` method first. For `getColor` you should return whatever color you want the simulator to use when drawing your critter. Colors are represented like `"Color.WHITE"`. For the random colors, each possible choice must be equally likely. You may use either a Random object or the `Math.random()` method. If your color changes based on moves, you will want some way to count how many moves a critter has made. This state should only be updated in the `getMove` method, and simply referenced in others (like `getColor` or `toString`).
 
 ### `toString()`
