@@ -15,9 +15,13 @@ These 3 pieces of information are provided by 3 methods present in each Critter 
 
 For example, here is a Food class who would always appear as a green “F” that would try to infect whatever critter is in front of it:
 
-```import java.awt.*;
+```
+import java.awt.*;
 
-public class Food extends Critter { public Action getMove(CritterInfo info) { return Action.INFECT; }
+public class Food extends Critter { 
+  public Action getMove(CritterInfo info) { 
+  return Action.INFECT; 
+}
 
 public Color getColor() {
     return Color.GREEN;
