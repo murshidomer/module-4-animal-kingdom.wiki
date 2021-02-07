@@ -37,3 +37,6 @@ The `getMove` method can return only 4 different things:
 - `Action.LEFT` Turn left (rotate 90 degrees counter-clockwise) 
 - `Action.RIGHT` Turn right (rotate 90 degrees clockwise) 
 - `Action.INFECT` Infect the critter in front of you
+
+This is why your return type is `“Action”`. You will need to use information about the area around your Critter to determine which Action to return. 
+For example, Bear, Tiger, WhiteTiger and NinjaCat should all return `Action.INFECT` if an enemy is in front of them. You can tell what is around your critter based on the `CritterInfo` object parameter
